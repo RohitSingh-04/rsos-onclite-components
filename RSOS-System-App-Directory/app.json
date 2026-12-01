@@ -1,5 +1,6 @@
 [
     {"app_name": "Browser", "latest_version": "1.0.0", "release_date": "01/12/2026", "url": "https://github.com/RohitSingh-04/Browser/releases/download/v1.0.0%2B1/Browser.apk"},
     {"app_name": "FileExplorer", "latest_version":"1.6.2", "release_date": "01/12/2026", "url": "https://github.com/RohitSingh-04/FileExplorer/releases/download/v1.0.0/FileExplorer.apk"},
-    {"app_name":"Milk_Khata", "latest_version":"1.1.0", "release_date": "28/11/2026", "url": "https://github.com/RohitSingh-04/Milk-Khata/releases/download/v1.1.0/Milk_Khata-v1.1.0.apk"}
+    {"app_name":"Milk_Khata", "latest_version":"1.1.0", "release_date": "28/11/2026", "url": "https://github.com/RohitSingh-04/Milk-Khata/releases/download/v1.1.0/Milk_Khata-v1.1.0.apk"},
+    {"app_name":"RSOS Updater", "latest_version":"1.0.0", "release_date": "02/12/2026", "url": "https://github.com/RohitSingh-04/RSOS-Updater/releases/download/v1.0.0/RSOS-Updater.apk"}
 ]
