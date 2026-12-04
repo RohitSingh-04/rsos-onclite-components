@@ -1,6 +1,57 @@
 [
-    {"app_name": "Browser", "package_name": "com.example.secret_browser","latest_version": "1.0.1", "latest_version_code": 2, "category": "General", "is_system":false, "release_date": "01/12/2026", "url": "https://github.com/RohitSingh-04/Browser/releases/download/v1.0.1/app-arm64-v8a-release.apk", "icon_url":"https://github.com/RohitSingh-04/Browser/blob/master/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png"},
-    {"app_name": "FileExplorer", "package_name": "com.explorer.fileexplorer", "latest_version":"1.6.2", "latest_version_code": 22, "category": "General", "is_system":false, "release_date": "01/12/2026", "url": "https://github.com/RohitSingh-04/FileExplorer/releases/download/v1.0.0/FileExplorer.apk", "icon_url":"https://github.com/RohitSingh-04/FileExplorer/blob/RSOS-Modifications/logo.png"},
-    {"app_name":"Milk_Khata", "package_name": "com.example.milk_khata", "latest_version":"1.1.0", "latest_version_code": 3, "category": "General", "is_system":false, "release_date": "28/11/2026", "url": "https://github.com/RohitSingh-04/Milk-Khata/releases/download/v1.1.0/Milk_Khata-v1.1.0-stable.apk", "icon_url":"https://github.com/RohitSingh-04/Milk-Khata/blob/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp"},
-    {"app_name":"RSOS Updater", "package_name": "com.rsos.rsosupdater", "latest_version":"1.0.1", "latest_version_code": 2, "category": "General", "is_system":false, "release_date": "02/12/2026", "url": "https://github.com/RohitSingh-04/RSOS-Updater/releases/download/v1.0.0/RSOS-Updater.apk", "icon_url":"https://github.com/RohitSingh-04/RSOS-Updater/blob/main/app/src/main/ic_launcher-playstore.png"}
+  {
+    "app_name": "Browser",
+    "package_name": "com.example.secret_browser",
+    "latest_version": "1.0.1",
+    "latest_version_code": 2,
+    "category": "General",
+    "is_system": false,
+    "release_date": "2026-12-01",
+    "url": "https://github.com/RohitSingh-04/Browser/releases/download/v1.0.1/app-arm64-v8a-release.apk",
+    "icon_url": "https://github.com/RohitSingh-04/Browser/blob/master/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png"
+  },
+  {
+    "app_name": "FileExplorer",
+    "package_name": "com.explorer.fileexplorer",
+    "latest_version": "1.6.2",
+    "latest_version_code": 22,
+    "category": "General",
+    "is_system": false,
+    "release_date": "2026-12-01",
+    "url": "https://github.com/RohitSingh-04/FileExplorer/releases/download/v1.0.0/FileExplorer.apk",
+    "icon_url": "https://github.com/RohitSingh-04/FileExplorer/blob/RSOS-Modifications/logo.png"
+  },
+  {
+    "app_name": "Milk_Khata",
+    "package_name": "com.example.milk_khata",
+    "latest_version": "1.1.0",
+    "latest_version_code": 3,
+    "category": "General",
+    "is_system": false,
+    "release_date": "2026-11-28",
+    "url": "https://github.com/RohitSingh-04/Milk-Khata/releases/download/v1.1.0/Milk_Khata-v1.1.0-stable.apk",
+    "icon_url": "https://github.com/RohitSingh-04/Milk-Khata/blob/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp"
+  },
+  {
+    "app_name": "RSOS Updater",
+    "package_name": "com.rsos.rsosupdater",
+    "latest_version": "1.0.1",
+    "latest_version_code": 2,
+    "category": "General",
+    "is_system": false,
+    "release_date": "2026-12-02",
+    "url": "https://github.com/RohitSingh-04/RSOS-Updater/releases/download/v1.0.0/RSOS-Updater.apk",
+    "icon_url": "https://github.com/RohitSingh-04/RSOS-Updater/blob/main/app/src/main/ic_launcher-playstore.png"
+  },
+  {
+    "app_name": "SSH Manager",
+    "package_name": "com.rsos.sshmanager",
+    "latest_version": "0.1.1",
+    "latest_version_code": 2,
+    "category": "Utility",
+    "is_system": false,
+    "release_date": "2026-12-04",
+    "url": "https://github.com/RohitSingh-04/SSH-Manager/releases/download/alpha-2/alpha-v0.1.1.apk",
+    "icon_url": "https://github.com/RohitSingh-04/SSH-Manager/releases/download/alpha-2/alpha-v0.1.1.apk"
+  }
 ]
