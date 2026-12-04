@@ -46,12 +46,12 @@
   {
     "app_name": "SSH Manager",
     "package_name": "com.rsos.sshmanager",
-    "latest_version": "0.1.1",
-    "latest_version_code": 2,
+    "latest_version": "0.1.2",
+    "latest_version_code": 3,
     "category": "Utility",
     "is_system": false,
     "release_date": "2026-12-04",
-    "url": "https://github.com/RohitSingh-04/SSH-Manager/releases/download/alpha-2/alpha-v0.1.1.apk",
+    "url": "https://github.com/RohitSingh-04/SSH-Manager/releases/download/beta-1/beta1.apk",
     "icon_url": "https://github.com/RohitSingh-04/SSH-Manager/blob/Main/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.webp"
   }
 ]
