@@ -53,5 +53,16 @@
     "release_date": "2026-12-04",
     "url": "https://github.com/RohitSingh-04/SSH-Manager/releases/download/v1.0.0/ssh-manager-v1.0.apk",
     "icon_url": "https://github.com/RohitSingh-04/SSH-Manager/blob/Main/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.webp"
+  },
+  {
+    "app_name": "Battery Manager",
+    "package_name": "com.rsos.batterymanager",
+    "latest_version": "1.0.0",
+    "latest_version_code": 1,
+    "category": "Utility",
+    "is_system": false,
+    "release_date": "2026-12-07",
+    "url": "https://github.com/RohitSingh-04/Battery-Manager/releases/download/v1.0.0/Battery-Manager-v1.0.0.apk",
+    "icon_url": "https://github.com/RohitSingh-04/Battery-Manager/raw/main/app/src/main/ic_launcher-playstore.png"
   }
 ]
