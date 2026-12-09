@@ -75,5 +75,16 @@
     "release_date": "2026-12-08",
     "url": "https://github.com/RohitSingh-04/mux-pilot/releases/download/v1.0.1/app-release.apk",
     "icon_url": "https://github.com/RohitSingh-04/mux-pilot/blob/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp"
+  },
+  {
+    "app_name": "RSOS Lock",
+    "package_name": "com.rsos.rsoslock",
+    "latest_version": "1.0.0",
+    "latest_version_code": 1,
+    "category": "Utility",
+    "is_system": false,
+    "release_date": "2026-12-09",
+    "url": "https://github.com/RohitSingh-04/rsos-lock/releases/download/v1.0.0/app-release.apk",
+    "icon_url": "https://github.com/RohitSingh-04/rsos-lock/blob/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp"
   }
 ]
