@@ -79,8 +79,8 @@
   {
     "app_name": "RSOS Lock",
     "package_name": "com.rsos.lock",
-    "latest_version": "1.0.0",
-    "latest_version_code": 1,
+    "latest_version": "1.0.2",
+    "latest_version_code": 2,
     "category": "Utility",
     "is_system": false,
     "release_date": "2026-12-09",
