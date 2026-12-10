@@ -79,12 +79,12 @@
   {
     "app_name": "RSOS Lock",
     "package_name": "com.rsos.lock",
-    "latest_version": "1.0.2",
-    "latest_version_code": 2,
+    "latest_version": "1.1.0",
+    "latest_version_code": 3,
     "category": "Utility",
     "is_system": false,
     "release_date": "2026-12-10",
-    "url": "https://github.com/RohitSingh-04/rsos-lock/releases/download/v1.0.1/lock-v1.0.2.apk",
+    "url": "https://github.com/RohitSingh-04/rsos-lock/releases/download/v1.1.0/Lock-v1.1.0.apk",
     "icon_url": "https://github.com/RohitSingh-04/rsos-lock/blob/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp"
   }
 ]
