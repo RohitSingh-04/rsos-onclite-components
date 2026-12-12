@@ -2,8 +2,8 @@
   {
     "app_name": "Browser",
     "package_name": "com.example.secret_browser",
-    "latest_version": "1.0.1",
-    "latest_version_code": 2,
+    "latest_version": "1.0.2",
+    "latest_version_code": 3,
     "category": "General",
     "is_system": false,
     "release_date": "2026-12-01",
